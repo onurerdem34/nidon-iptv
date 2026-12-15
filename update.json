@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "2.8",
+  "versionCode": 11,
+  "versionName": "2.9",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "2a01acb305399d04a7cb07c8475de2c2627d90cba2111cd1cf97ced8edde7d5e",
-  "notes": "Yeni kanal bilgi paneli: önceki/sonraki kanal, şimdi ve sonra oynayan program, kalan süre, saat, ses/altyazı ve gerçek yayın kalitesi.\nNumarayla kanal seçerken eşleşen kanalın adı görünüyor.\nYan menüde gezinme düzeltildi: içerik kaydırılmış olsa da odak menüde kalıyor, en alttan en üste döner."
+  "sha256": "65cff82c62d2ada49230d853fd19e89e64772443bf2fe403e7c826ba7d8aa2d9",
+  "notes": "Kanal bilgi paneli küçültüldü ve sadeleştirildi.\nAltyazı etiketi yalnızca altyazı açıkken görünür."
 }

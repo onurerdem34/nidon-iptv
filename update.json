@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "3.1",
-  "apkUrl": "NIDON-IPTV-3.1.apk",
-  "sha256": "0db966e6176351e0b3bd389cb571bc653fc7a77028b217a633cb717b97317df7",
-  "notes": "Kanal logolarının arkasında görünen harfler ve renkli zemin kaldırıldı; baş harfler yalnızca logo yoksa görünür."
+  "versionCode": 14,
+  "versionName": "Beta 14",
+  "apkUrl": "NIDON-IPTV-Beta-14.apk",
+  "sha256": "4331ab14d1fdd54c0bd68eb2b55c585e0ab11395e2d93d7c71802f34ac7f178e",
+  "notes": "Yeni ana ekran: son izlenen kanal canlı önizlemeyle, Canlı TV / Filmler / Diziler kutuları ve favori kanallar.\nFilm ve dizi satırları ana ekrandan kaldırıldı.\nCanlı önizleme Ayarlar > Ana ekran'dan kapatılabilir."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
+  "versionCode": 12,
+  "versionName": "3.0",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "65cff82c62d2ada49230d853fd19e89e64772443bf2fe403e7c826ba7d8aa2d9",
-  "notes": "Kanal bilgi paneli küçültüldü ve sadeleştirildi.\nAltyazı etiketi yalnızca altyazı açıkken görünür."
+  "sha256": "94c524a9b6dc1715cbd3d029190ba293b2a501da3139620e0070f98816e83b1c",
+  "notes": "Kanal bilgi paneli daha küçük ve sade: program bilgisi solda, kanal geçişi (önceki / şimdiki / sonraki) sağda."
 }

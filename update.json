@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
+  "versionCode": 8,
+  "versionName": "2.6",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "4f88d1b905fd4196070375e62d02d6e6a37a392cfcbaf212cd2dd13213853c4d",
-  "notes": "Ana ekranda yetişkin içerikler artık hiç görünmüyor.\nTanıtım alanında ve film satırında yerli 2026 filmleri öne çıkıyor.\nTanıtım görselinin alt satırlara taşması düzeltildi."
+  "sha256": "cf42c77a0279c45508553220defa35e599ae6864687f49ede4487af06221277d",
+  "notes": "Ana ekranda dört satır: Yerli Filmler, Yabancı Filmler, Yerli Diziler, Yabancı Diziler.\nHer satır Ayarlar > Ana ekran'dan istediğin kategorilere bağlanabilir; bağlanmazsa kategori adına göre otomatik dolar (ör. TR/FILM ~ YERLI 2026).\nYetişkin içerik ana ekranda görünmez."
 }

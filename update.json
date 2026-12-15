@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
+  "versionCode": 9,
+  "versionName": "2.7",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "cf42c77a0279c45508553220defa35e599ae6864687f49ede4487af06221277d",
-  "notes": "Ana ekranda dört satır: Yerli Filmler, Yabancı Filmler, Yerli Diziler, Yabancı Diziler.\nHer satır Ayarlar > Ana ekran'dan istediğin kategorilere bağlanabilir; bağlanmazsa kategori adına göre otomatik dolar (ör. TR/FILM ~ YERLI 2026).\nYetişkin içerik ana ekranda görünmez."
+  "sha256": "547773b741e5258a109db21dc7ab4d5d847a1f393722bc3972fecd7636431a20",
+  "notes": "Yan menüde Ayarlar'dan aşağı basınca en üste (Ara), Ara'dan yukarı basınca en alta (Ayarlar) geçiliyor.\nAna ekranda Yerli/Yabancı Film ve Dizi satırları Ayarlar'dan kategorilere bağlanabiliyor."
 }

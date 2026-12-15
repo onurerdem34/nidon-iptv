@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
+  "versionCode": 6,
+  "versionName": "2.4",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "e96cda48b2b222fda366ae775167f8d6f4a52d9eefa03f82dadfd1593a2c246b",
-  "notes": "Uygulama içi güncelleme eklendi.\nKalıcı imza anahtarına geçildi."
+  "sha256": "52a23e459b62401038d0c4a80c6af1c0cb78e818154e681b53e62a4e25424b1d",
+  "notes": "Yeni ana ekran: yan menü, izlemeye devam et tanıtımı, favori kanallar ve son eklenen filmler.\nSağ üstte hava durumu, tarih ve Fenerbahçe'nin sıradaki maçı.\nGüncelleme gelince hava durumunun solunda \"Güncelleme mevcut\" uyarısı."
 }

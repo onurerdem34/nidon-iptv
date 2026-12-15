@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.0",
-  "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "94c524a9b6dc1715cbd3d029190ba293b2a501da3139620e0070f98816e83b1c",
-  "notes": "Kanal bilgi paneli daha küçük ve sade: program bilgisi solda, kanal geçişi (önceki / şimdiki / sonraki) sağda."
+  "versionCode": 13,
+  "versionName": "3.1",
+  "apkUrl": "NIDON-IPTV-3.1.apk",
+  "sha256": "0db966e6176351e0b3bd389cb571bc653fc7a77028b217a633cb717b97317df7",
+  "notes": "Kanal logolarının arkasında görünen harfler ve renkli zemin kaldırıldı; baş harfler yalnızca logo yoksa görünür."
 }

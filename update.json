@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.7",
+  "versionCode": 10,
+  "versionName": "2.8",
   "apkUrl": "NIDON-IPTV.apk",
-  "sha256": "547773b741e5258a109db21dc7ab4d5d847a1f393722bc3972fecd7636431a20",
-  "notes": "Yan menüde Ayarlar'dan aşağı basınca en üste (Ara), Ara'dan yukarı basınca en alta (Ayarlar) geçiliyor.\nAna ekranda Yerli/Yabancı Film ve Dizi satırları Ayarlar'dan kategorilere bağlanabiliyor."
+  "sha256": "2a01acb305399d04a7cb07c8475de2c2627d90cba2111cd1cf97ced8edde7d5e",
+  "notes": "Yeni kanal bilgi paneli: önceki/sonraki kanal, şimdi ve sonra oynayan program, kalan süre, saat, ses/altyazı ve gerçek yayın kalitesi.\nNumarayla kanal seçerken eşleşen kanalın adı görünüyor.\nYan menüde gezinme düzeltildi: içerik kaydırılmış olsa da odak menüde kalıyor, en alttan en üste döner."
 }

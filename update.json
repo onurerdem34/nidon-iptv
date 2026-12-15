@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "Beta 14",
-  "apkUrl": "NIDON-IPTV-Beta-14.apk",
-  "sha256": "4331ab14d1fdd54c0bd68eb2b55c585e0ab11395e2d93d7c71802f34ac7f178e",
-  "notes": "Yeni ana ekran: son izlenen kanal canlı önizlemeyle, Canlı TV / Filmler / Diziler kutuları ve favori kanallar.\nFilm ve dizi satırları ana ekrandan kaldırıldı.\nCanlı önizleme Ayarlar > Ana ekran'dan kapatılabilir."
+  "versionCode": 15,
+  "versionName": "Beta 15",
+  "apkUrl": "NIDON-IPTV-Beta-15.apk",
+  "sha256": "37f62b7fb2d130a929f605481018ad763aecf6c27b5ae04850e399ee05e71ca8",
+  "notes": "Ana ekranda kumanda gezinmesi düzeltildi: odak artık menü ile içerik arasında karışmıyor.\nFilmler ve Diziler kutuları doğru sekmeyi açıyor."
 }
